@@ -16,7 +16,7 @@ It showcases two Python projects:
 - OpenPyXL
 - OpenAI
 - LangChain
-- FAISS
+- Chroma
 - GitHub
 - Streamlit Cloud
 

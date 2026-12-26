@@ -61,7 +61,7 @@ st.header("About Me")
 st.write(
     """
 I am a Python developer focused on building useful tools with Streamlit, Pandas,
-OpenAI, LangChain, FAISS, and automation libraries.
+OpenAI, LangChain, Chroma, and automation libraries.
 
 I enjoy creating simple and practical apps that solve real problems. My main focus
 is building automation tools, data dashboards, and AI document chatbots.
@@ -97,7 +97,7 @@ with col2:
         """
 - OpenAI API  
 - LangChain  
-- FAISS vector search  
+- Chroma vector search  
 - PDF Q&A chatbot  
 - Document-based AI apps  
 """
@@ -180,7 +180,7 @@ uses an AI model to generate answers.
 - Extract text from PDF files  
 - Split document text into chunks  
 - Create embeddings  
-- Store and search vectors using FAISS  
+- Store and search vectors using Chroma  
 - Retrieve relevant document sections  
 - Generate document-based answers  
 - Simple Streamlit interface  
@@ -188,7 +188,7 @@ uses an AI model to generate answers.
     )
 
     st.write("**Tech Stack:**")
-    st.write("Python, Streamlit, OpenAI, LangChain, FAISS, PDF processing")
+    st.write("Python, Streamlit, OpenAI, LangChain, Chroma, PDF processing")
 
     btn3, btn4 = st.columns(2)
 
